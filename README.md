@@ -17,6 +17,7 @@ I'm Emad, a Software Engineer and Technical Lead in Berlin. I lead the developme
 
 #### :toolbox: Things I've built
 
+- [celeroxide](https://github.com/CodeWithEmad/celeroxide): a fast Prometheus exporter for Celery, written in Rust
 - [Maintenance page Helm chart](https://github.com/CodeWithEmad/helm-charts): a ready-made maintenance page for your Kubernetes services
 - [GitLab MR Approval Guard](https://github.com/CodeWithEmad/gitlab-mr-approval-extension): a browser extension that blocks merging until there is an approval
 - [gh fork-cleanup](https://github.com/CodeWithEmad/gh-fork-cleanup): a GitHub CLI extension to clean up your forks
